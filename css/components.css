@@ -98,13 +98,14 @@
 }
 
 .nav-link {
-  padding: 8px 14px;
+  padding: 8px 10px;
   color: var(--color-text-secondary);
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
   transition: color var(--transition-normal);
   position: relative;
 }
@@ -113,8 +114,8 @@
   content: "";
   position: absolute;
   bottom: 0;
-  left: 14px;
-  right: 14px;
+  left: 10px;
+  right: 10px;
   height: 1px;
   background-color: var(--color-accent);
   transform: scaleX(0);
