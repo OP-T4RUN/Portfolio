@@ -135,30 +135,6 @@
   gap: 12px;
 }
 
-.hci-lens-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  height: 38px;
-  padding: 0 16px;
-  background: transparent;
-  border: 1px solid var(--color-border-subtle);
-  color: var(--color-text-primary);
-  font-family: var(--font-sans);
-  font-size: 0.7rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  cursor: pointer;
-  transition: all var(--transition-normal);
-}
-
-.hci-lens-toggle:hover, .hci-lens-toggle.active {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
-  background: var(--color-accent-light);
-}
-
 .icon-btn {
   display: flex;
   align-items: center;
@@ -1567,11 +1543,57 @@
   color: var(--color-accent);
 }
 
+/* Featured Award Card (ETHGlobal Mumbai 2026) */
+.award-feature-card {
+  display: grid;
+  grid-template-columns: minmax(260px, 380px) 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 24px;
+}
+
+.award-feature-media {
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.award-feature-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.award-feature-title {
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+.award-feature-track {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.award-feature-desc {
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .award-feature-card {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Print Styles */
 @media print {
   .header-nav, .editorial-gridlines, .paper-noise-overlay, .hero-cta-group,
   .filter-tabs, .sim-controls, .btn, .toast-container, .back-to-top,
-  .command-palette-modal, .hci-lens-toggle {
+  .command-palette-modal {
     display: none !important;
   }
 

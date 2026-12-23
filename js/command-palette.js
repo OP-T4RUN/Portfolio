@@ -1,6 +1,6 @@
 /**
  * Command Palette (Ctrl+K)
- * Power-user accelerator supporting Nielsen Heuristic #7 (Flexibility & Efficiency of Use)
+ * Power-user quick navigation and actions accelerator
  */
 
 const CommandPalette = {
@@ -18,19 +18,11 @@ const CommandPalette = {
     { id: 'nav-certs', title: 'Go to Verified Certifications', category: 'Navigation', icon: '📜', action: () => CommandPalette.scrollTo('#certifications') },
     { id: 'nav-blogs', title: 'Go to Technical Blogs & Research Notes', category: 'Navigation', icon: '✍️', action: () => CommandPalette.scrollTo('#blogs') },
     { id: 'nav-contact', title: 'Go to Contact & Social Connect', category: 'Navigation', icon: '📬', action: () => CommandPalette.scrollTo('#contact') },
-    { id: 'nav-usability', title: 'Go to HCI Usability Evaluation Suite', category: 'Navigation', icon: '🧪', action: () => CommandPalette.scrollTo('#usability-lab') },
 
     // Interactive Simulators
     { id: 'sim-logistics', title: 'Launch MaargAI Risk Anomaly Simulator', category: 'Simulators', icon: '🚚', action: () => { CommandPalette.scrollTo('#projects'); Simulators.logistics.injectAnomaly('deviation'); } },
     { id: 'sim-traffic', title: 'Launch AI Network Traffic Classifier (CIC-IDS 2017)', category: 'Simulators', icon: '📡', action: () => { CommandPalette.scrollTo('#projects'); Simulators.traffic.classify('ddos'); } },
     { id: 'sim-enterprise', title: 'Launch Enterprise AD & SIEM Topology Explorer', category: 'Simulators', icon: '🖥️', action: () => { CommandPalette.scrollTo('#projects'); Simulators.enterprise.selectNode('dc'); } },
-
-    // HCI Tools
-    { id: 'tool-lens', title: 'Toggle HCI Principles Lens (Overlay)', category: 'HCI Tools', icon: '🔍', action: () => HciInspector.toggle() },
-    { id: 'tool-benchmark', title: 'Start Guided Usability Benchmark Test', category: 'HCI Tools', icon: '⏱️', action: () => UsabilitySuite.benchmark.start() },
-    { id: 'tool-sus', title: 'Open System Usability Scale (SUS) Calculator', category: 'HCI Tools', icon: '📊', action: () => CommandPalette.scrollTo('#sus-section') },
-    { id: 'tool-matrix', title: 'View Nielsen 10 Heuristics Audit Matrix', category: 'HCI Tools', icon: '📋', action: () => CommandPalette.scrollTo('#heuristic-section') },
-    { id: 'tool-report', title: 'View Formal Academic HCI Report', category: 'HCI Tools', icon: '📑', action: () => window.openHciReportModal && window.openHciReportModal() },
 
     // Actions & Shortcuts
     { id: 'act-theme', title: 'Toggle Dark / Light Theme', category: 'Actions', icon: '🌓', action: () => window.toggleTheme && window.toggleTheme() },
@@ -85,7 +77,7 @@ const CommandPalette = {
               type="text"
               id="palette-input"
               class="palette-input"
-              placeholder="Search sections, projects, blogs, simulators, or HCI tools... (Press ESC to close)"
+              placeholder="Search sections, projects, blogs, simulators, or actions... (Press ESC to close)"
               autocomplete="off"
             />
             <span class="palette-esc-badge">ESC</span>
@@ -143,7 +135,7 @@ const CommandPalette = {
     if (this.filteredItems.length === 0) {
       container.innerHTML = `
         <div class="palette-empty">
-          <p>No matching commands found. Try 'project', 'sus', 'research', or 'h1'.</p>
+          <p>No matching commands found. Try 'project', 'research', 'github', or 'resume'.</p>
         </div>
       `;
       return;

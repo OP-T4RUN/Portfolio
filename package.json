@@ -1,18 +1,17 @@
 {
-  "name": "tarun-bajotra-hci-profile",
+  "name": "tarun-bajotra-portfolio",
   "version": "1.0.0",
-  "description": "Interactive Personal Profile & Usability Evaluation Suite for Tarun Kumar Bajotra (VJTI Mumbai)",
+  "description": "Interactive Personal Portfolio for Tarun Kumar Bajotra (VJTI Mumbai)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
   },
   "keywords": [
-    "hci",
-    "human-computer-interaction",
-    "usability-evaluation",
     "portfolio",
     "cybersecurity",
+    "computer-engineering",
+    "distributed-systems",
     "vjti"
   ],
   "author": "Tarun Kumar Bajotra",

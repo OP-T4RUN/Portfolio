@@ -1,54 +1,58 @@
 /**
- * Profile & HCI Evaluation Data Store
+ * Portfolio Data Store
  * Tarun Kumar Bajotra | Computer Engineering @ VJTI Mumbai
  */
 
 const PROFILE_DATA = {
   personal: {
     name: "Tarun Kumar Bajotra",
-    title: "Computer Engineering Undergraduate & Cybersecurity Researcher",
+    title: "Computer Engineering Undergraduate",
     institution: "Veermata Jijabai Technological Institute (VJTI), Mumbai",
-    degree: "B.Tech. in Computer Engineering (Expected 2028)",
+    degree: "B.Tech. in Computer Engineering; Minor in Cybersecurity (Expected 2028)",
     cgpa: "8.72 / 10",
     email: "tarunbajotra2006@gmail.com",
     phone: "+91 9622791729",
     location: "Mumbai, Maharashtra, India",
-    availability: "Available for Summer 2026/2027 Software & Security Research Internships",
-    bio: "Computer Engineering undergraduate at VJTI with an 8.72/10 CGPA and hands-on experience in Python, C++, PostgreSQL, network traffic analysis, and cloud-based applications. Built data processing and network classification workflows, contributed to a real-time risk-monitoring platform, and conducted cybersecurity research involving mathematical modeling of cyberattacks. Passionate about software engineering, distributed systems, networking, and cloud security.",
+    dob: "12 March 2007",
+    nationality: "Indian",
+    website: "https://op-t4run.github.io/Portfolio/",
+    availability: "Available for Software Engineering & Cybersecurity Internships",
+    bio: "Computer Engineering undergraduate at Veermata Jijabai Technological Institute (VJTI), Mumbai, with a CGPA of 8.72/10, a Minor in Cybersecurity, and expected graduation in 2028. Research Intern at IIIT Una, with experience in mathematical modelling of cyberattacks and optimal-control mitigation. Experienced in developing full-stack applications, AI-powered document retrieval systems, Python data pipelines, and network traffic classification workflows. Academic background includes Optimization Techniques, alongside practical experience in programming, data analysis, cybersecurity, and technical documentation.",
     socials: [
       { name: "GitHub", url: "https://github.com/OP-T4RUN", icon: "github", handle: "@OP-T4RUN" },
-      { name: "LinkedIn", url: "https://www.linkedin.com/in/tarun-kumar-bajotra-240416371", icon: "linkedin", handle: "Tarun Kumar Bajotra" },
+      { name: "LinkedIn", url: "https://linkedin.com/in/tarun-kumar-bajotra-240416371", icon: "linkedin", handle: "Tarun Kumar Bajotra" },
       { name: "TryHackMe", url: "https://tryhackme.com/p/OPT4RUN", icon: "shield", handle: "OPT4RUN (Top 1% Global)" },
+      { name: "Web", url: "https://op-t4run.github.io/Portfolio/", icon: "globe", handle: "op-t4run.github.io/Portfolio" },
       { name: "Email", url: "mailto:tarunbajotra2006@gmail.com", icon: "mail", handle: "tarunbajotra2006@gmail.com" }
     ],
     stats: [
-      { label: "CGPA (VJTI)", value: "8.72", detail: "Top tier academic standing", icon: "award" },
+      { label: "CGPA (VJTI)", value: "8.72", detail: "Minor in Cybersecurity", icon: "award" },
+      { label: "ETHGlobal Mumbai", value: "1st Place", detail: "Build on Arkiv (2026)", icon: "trophy" },
       { label: "TryHackMe Rank", value: "Top 1%", detail: "Global Cybersecurity Standing (@OPT4RUN)", icon: "shield" },
-      { label: "Model Accuracy", value: "95%", detail: "CIC-IDS 2017 Traffic Classifier", icon: "activity" },
-      { label: "Certifications", value: "7+", detail: "Cisco, Google, TryHackMe", icon: "check-circle" }
+      { label: "Model Accuracy", value: "95%", detail: "CIC-IDS 2017 Traffic Classifier", icon: "activity" }
     ]
   },
 
   education: {
     institution: "Veermata Jijabai Technological Institute (VJTI)",
-    location: "Mumbai, India",
-    degree: "Bachelor of Technology in Computer Engineering",
-    timeline: "2024 – Expected 2028",
-    cgpa: "8.72 / 10.0",
+    location: "Mumbai, Maharashtra, India",
+    degree: "Bachelor of Technology (B.Tech.) in Computer Engineering; Minor in Cybersecurity",
+    timeline: "2024 – 2028",
+    cgpa: "8.72 / 10",
     status: "Undergraduate Student",
-    description: "Premier state engineering institute known for rigorous computational theory and practical systems architecture.",
+    description: "Premier technological institute known for rigorous computational theory, optimization techniques, cybersecurity, and practical systems architecture.",
     coursework: [
+      { name: "Optimization Techniques", grade: "Core", desc: "Linear & non-linear optimization, optimal control, resource allocation" },
       { name: "Data Structures & Algorithms", grade: "A+", desc: "Complexity, trees, graphs, dynamic programming" },
       { name: "Object-Oriented Programming (C++)", grade: "A", desc: "Design patterns, memory management, STL" },
       { name: "Computer Networks & TCP/IP", grade: "A+", desc: "OSI layers, routing, congestion, socket programming" },
       { name: "Database Management Systems", grade: "A", desc: "Relational algebra, SQL, indexing, transaction ACID" },
-      { name: "Operating Systems & Linux", grade: "A", desc: "Process scheduling, IPC, memory paging, bash scripting" },
-      { name: "Discrete Mathematics", grade: "A", desc: "Graph theory, combinatorics, proof techniques, logic" }
+      { name: "Operating Systems & Linux", grade: "A", desc: "Process scheduling, IPC, memory paging, bash scripting" }
     ],
     activities: [
+      "1st Place Winner at ETHGlobal Mumbai 2026 (Build on Arkiv partner track).",
       "Active participant in technical hackathons and CTF (Capture The Flag) cyber challenges.",
-      "Collaborator in collegiate open-source software and security study circles.",
-      "Engaged in technical documentation and peer mentoring in networking concepts."
+      "Collaborator in collegiate open-source software, AI retrieval, and security study circles."
     ]
   },
 
@@ -61,13 +65,29 @@ const PROFILE_DATA = {
       period: "June 2026 – July 2026",
       type: "Academic & Systems Security Research",
       badge: "Cybersecurity Research",
+      hasEquation: true,
       highlights: [
-        "Investigated mathematical modeling of cyberattacks and their optimal control, using quantitative approaches to study attack propagation risk and mitigation strategies.",
+        "Analysed mathematical models of cyberattacks and optimal-control mitigation strategies.",
         "Formulated non-linear dynamical systems (epidemic spreading models such as SIR/SEIR variants) to analyze malware and botnet proliferation across heterogeneous network topologies.",
-        "Applied Pontryagin's Maximum/Minimum Principle to identify optimal dynamic security resource allocation (quarantine, patching cadence, and packet inspection bandwidth) under bounded budgetary constraints.",
-        "Contributed to an academic research paper, applying analytical reasoning, reproducible simulations, and technical documentation to communicate research findings."
+        "Applied Pontryagin's Maximum/Minimum Principle to identify optimal dynamic security resource allocation under bounded budgetary constraints.",
+        "Contributed research findings to an academic research paper and documented research methods and results for technical review."
       ],
-      tags: ["Optimal Control", "Mathematical Modeling", "Cyberattack Dynamics", "Differential Equations", "Python", "Technical Paper"]
+      tags: ["Optimal Control", "Mathematical Modeling", "Cyberattack Dynamics", "Differential Equations", "Python", "Technical Documentation"]
+    },
+    {
+      id: "zugzwang",
+      role: "X (Twitter) Social Media Head & Prediction Market API Developer",
+      organization: "Zugzwang (Startup)",
+      location: "Remote / India",
+      period: "Volunteer & Engineering Involvement",
+      type: "Startup Leadership & Backend Engineering",
+      badge: "Startup & API Team",
+      hasEquation: false,
+      highlights: [
+        "Serve as the X (formerly Twitter) Social Media Head at Zugzwang, driving community outreach and product visibility.",
+        "Contribute as a member of the engineering team involved in developing the startup's prediction market API."
+      ],
+      tags: ["Prediction Market API", "REST APIs", "Startup Engineering", "Social Media Strategy"]
     }
   ],
 
@@ -141,101 +161,112 @@ const PROFILE_DATA = {
     languages: [
       { name: "Python", level: 92, category: "Core" },
       { name: "C++", level: 85, category: "Core" },
+      { name: "JavaScript", level: 84, category: "Core" },
       { name: "SQL (PostgreSQL)", level: 88, category: "Core" },
-      { name: "Bash Scripting", level: 84, category: "Scripting" },
+      { name: "Kotlin", level: 78, category: "Mobile" },
+      { name: "Bash", level: 84, category: "Scripting" },
       { name: "PowerShell", level: 78, category: "Scripting" }
     ],
-    softwareAndData: [
-      { name: "PostgreSQL", desc: "Relational schemas, indexing, query optimization" },
-      { name: "Pandas", desc: "Feature engineering, data cleaning, matrix transforms" },
+    frameworksAndApis: [
+      { name: "React", desc: "Component-driven web interfaces & state management" },
+      { name: "Node.js & Express.js", desc: "Backend services, middleware, async APIs" },
+      { name: "FastAPI", desc: "High-performance Python REST services & ML endpoints" },
       { name: "REST APIs", desc: "JSON web services, endpoint architecture, authentication" },
-      { name: "Data Processing", desc: "Stream ETL, time-series aggregation, normalization" },
-      { name: "Feature Engineering", desc: "Dimensionality reduction, flow statistical metrics" }
+      { name: "Jetpack Compose", desc: "Modern declarative Android UI in Kotlin" }
     ],
-    cloudAndTools: [
-      { name: "Google Cloud Platform", desc: "Compute Engine, Cloud Storage, IAM, monitoring" },
-      { name: "Apache Kafka", desc: "Distributed pub/sub, message streaming, topic partitioning" },
-      { name: "Docker", desc: "Containerization, reproducible microservice setups" },
-      { name: "Git & GitHub", desc: "Version control, branching workflows, PR reviews" }
+    dataAndAi: [
+      { name: "PostgreSQL & pgvector", desc: "Relational schemas, indexing, vector similarity search" },
+      { name: "Gemini API & LLM Apps", desc: "Prompt engineering, AI-powered document retrieval" },
+      { name: "Pandas & Apache Kafka", desc: "Data preprocessing, feature engineering, stream ETL" },
+      { name: "OpenCV & Image Processing", desc: "Computer vision pipelines & classification workflows" }
     ],
     networkingAndSecurity: [
-      { name: "TCP/IP Fundamentals", desc: "Subnetting, packet routing, flow control, handshake analysis" },
-      { name: "Wireshark", desc: "Deep packet inspection, protocol dissection, stream reconstruction" },
-      { name: "Tshark", desc: "CLI packet extraction, automated packet stream parsing" },
-      { name: "Nmap", desc: "Network discovery, port scanning, service vulnerability audit" },
-      { name: "Splunk", desc: "Enterprise SIEM, SPL querying, search pipelines, dashboarding" },
-      { name: "ELK Stack", desc: "Elasticsearch, Logstash, Kibana log ingestion and visual analytics" }
+      { name: "Wireshark & TShark", desc: "Deep packet inspection, protocol dissection, CLI stream parsing" },
+      { name: "Splunk & ELK Stack", desc: "SIEM querying, log analysis, threat detection" },
+      { name: "Snort, Zeek & Wazuh", desc: "Intrusion detection, network monitoring, endpoint security" },
+      { name: "Metasploit & Nmap", desc: "Network discovery, vulnerability assessment, auditing" },
+      { name: "Volatility, KAPE & Autopsy", desc: "Memory forensics, triage, digital forensic investigations" },
+      { name: "MITRE ATT&CK & Incident Response", desc: "TCP/IP, DNS, VPN, threat modeling & mitigation" }
     ],
-    systems: [
-      { name: "Linux (Debian / Kali / Ubuntu)", desc: "System administration, kernel parameters, permissions" },
-      { name: "Windows Server", desc: "Server Manager, DNS, DHCP, security event logs" },
-      { name: "Active Directory (AD)", desc: "Domain services, OUs, Group Policy Objects (GPO), LDAP" }
-    ]
+    systemsAndCloud: [
+      { name: "Linux & Kali Linux", desc: "System administration, security tooling, shell scripting" },
+      { name: "Windows Server & Active Directory", desc: "Domain services, GPOs, LDAP, enterprise lab environments" },
+      { name: "Google Cloud, Git & Docker", desc: "Cloud deployment, containerization, version control" },
+      { name: "CS Foundations", desc: "DSA, OOP, Database Fundamentals, SDLC, Debugging, Quantitative Analysis, Technical Documentation" }
+    ],
+    personalSkills: {
+      languages: ["English — Intermediate (B1)", "Hindi — Native / Bilingual"],
+      competencies: ["Analytical Thinking", "Quantitative Problem Solving", "Research and Technical Documentation"],
+      interests: ["Chess", "Gaming", "Reading"]
+    }
   },
 
+  awards: [
+    {
+      id: "ethglobal-arkiv-2026",
+      title: "1st Place — Build on Arkiv (from scratch)",
+      event: "ETHGlobal Mumbai 2026",
+      date: "2026",
+      track: "Winner, Arkiv Partner Track",
+      image: "ETH-Arkiv.jpeg",
+      description: "Won 1st Place in the Build on Arkiv (from scratch) partner track at ETHGlobal Mumbai 2026."
+    }
+  ],
+
   certifications: [
-    {
-      id: "cisco-networking-basics",
-      name: "Networking Basics",
-      issuer: "Cisco Networking Academy",
-      category: "Networking",
-      status: "Completed",
-      icon: "network",
-      description: "Fundamental networking concepts, OSI model, IP addressing, basic switch configuration."
-    },
-    {
-      id: "cisco-devices-config",
-      name: "Networking Devices and Initial Configuration",
-      issuer: "Cisco Networking Academy",
-      category: "Networking",
-      status: "Completed",
-      icon: "sliders",
-      description: "Router and switch setup, CLI navigation, port security, VLAN segmentation."
-    },
     {
       id: "google-cybersecurity",
       name: "Google Cybersecurity Professional Certificate",
       issuer: "Google",
+      date: "December 2025",
       category: "Cybersecurity",
       status: "Completed",
-      icon: "shield-check",
-      description: "8-course specialization covering SIEM tools, Linux CLI, SQL, Python automation, and incident response."
+      description: "Professional training in cybersecurity fundamentals, security operations, SIEM tools, Linux, SQL, Python automation, and threat analysis."
+    },
+    {
+      id: "thm-adv-endpoint",
+      name: "Advanced Endpoint Investigations",
+      issuer: "TryHackMe",
+      date: "1 November 2026",
+      category: "Forensics & DFIR",
+      status: "Completed",
+      description: "Hands-on endpoint forensics, threat hunting, memory analysis, and incident investigation workflows."
+    },
+    {
+      id: "thm-cyber-101",
+      name: "Cyber Security 101",
+      issuer: "TryHackMe",
+      date: "28 August 2025",
+      category: "Cybersecurity",
+      status: "Completed",
+      description: "Core security principles, networking, cryptography fundamentals, offensive & defensive tooling."
+    },
+    {
+      id: "thm-pre-security",
+      name: "Pre Security (Legacy)",
+      issuer: "TryHackMe",
+      date: "24 July 2025",
+      category: "Foundations",
+      status: "Completed",
+      description: "Network fundamentals, web application security basics, and operating system fundamentals."
+    },
+    {
+      id: "cisco-cyber-networking",
+      name: "Cybersecurity and Networking Courses",
+      issuer: "Cisco Networking Academy",
+      date: "Completed",
+      category: "Networking & Defense",
+      status: "Completed",
+      description: "Networking Basics; Networking Devices and Initial Configuration; Network Defense; Introduction to Cybersecurity."
     },
     {
       id: "thm-soc-1",
       name: "SOC Level 1 Path",
       issuer: "TryHackMe",
-      category: "Cybersecurity",
+      date: "Completed",
+      category: "Security Operations",
       status: "Completed",
-      icon: "check-circle",
       description: "Hands-on threat intelligence, Wireshark, Splunk, Snort, phishing analysis, and endpoint forensics."
-    },
-    {
-      id: "thm-soc-2",
-      name: "SOC Level 2 Path",
-      issuer: "TryHackMe",
-      category: "Cybersecurity",
-      status: "In Progress (75%)",
-      icon: "loader",
-      description: "Advanced incident response, memory forensics, threat hunting, malware analysis."
-    },
-    {
-      id: "thm-pre-security",
-      name: "Pre-Security Learning Path",
-      issuer: "TryHackMe",
-      category: "Cybersecurity",
-      status: "Completed",
-      icon: "lock",
-      description: "Network fundamentals, web application security basics, operating system fundamentals."
-    },
-    {
-      id: "thm-cyber-101",
-      name: "Cybersecurity 101",
-      issuer: "TryHackMe",
-      category: "Cybersecurity",
-      status: "Completed",
-      icon: "cpu",
-      description: "Core security principles (CIA triad), cryptography concepts, threat actors, and attack vectors."
     }
   ],
 
@@ -383,211 +414,6 @@ While NoSQL databases are common for telemetry, logistics anomaly logic requires
 - Leveraged asynchronous worker queues to offload heavy route variance calculations from the main HTTP API thread.
 - Implemented WebSocket channels for live dashboard streaming, delivering risk spike alerts in under 120 milliseconds.
       `
-    }
-  ],
-
-  // Established Human-Computer Interaction (HCI) Principles Matrix
-  hciPrinciples: [
-    {
-      id: "H1",
-      heuristic: "Visibility of System Status",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 1,
-      targetSelector: "#live-status-indicator, #scroll-progress, .status-badge",
-      title: "Real-Time System & Feedback Visibility",
-      description: "The interface keeps users informed about what is happening through appropriate feedback within a reasonable time. Examples include the live status badge, real-time scroll progress bar, active navigation indicator, and instant form submission state indicators.",
-      auditSeverity: 0,
-      implementationEvidence: "Scroll progress bar atop header; pulsing live availability beacon; real-time packet generation counter in hero console; instant toast confirmations.",
-      cognitiveBenefit: "Reduces anxiety, confirms user actions, and establishes clear system state transparency."
-    },
-    {
-      id: "H2",
-      heuristic: "Match Between System and Real World",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 2,
-      targetSelector: ".terminal-window, .metric-card, .filter-chip",
-      title: "Familiar Metaphors & Industry Vernacular",
-      description: "Uses words, phrases, and concepts familiar to the user rather than internal jargon. Technical metrics adopt standard formats (CGPA /10, 95% Accuracy, ms latency) and network engineers recognize standard terminal headers and protocol tabs.",
-      auditSeverity: 0,
-      implementationEvidence: "Terminal window controls (red/yellow/green pills); SIEM dashboard metaphor for enterprise lab; standard network protocol chips.",
-      cognitiveBenefit: "Aligns mental models, eliminating cognitive dissonance between virtual UI and real-world domain expectations."
-    },
-    {
-      id: "H3",
-      heuristic: "User Control and Freedom",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 3,
-      targetSelector: ".modal-close, #btn-reset-filters, #btn-back-to-top",
-      title: "Emergency Exits & Reversible Actions",
-      description: "Users often choose functions by mistake and need a clearly marked 'emergency exit' to leave the unwanted state without having to go through an extended dialogue.",
-      auditSeverity: 0,
-      implementationEvidence: "Every modal closes via prominent close buttons, clicking backdrop, or pressing the standard ESC key; active filters have a one-click 'Clear All' button; persistent Back to Top navigation.",
-      cognitiveBenefit: "Promotes exploratory browsing by eliminating fear of getting trapped or breaking interface state."
-    },
-    {
-      id: "H4",
-      heuristic: "Consistency and Standards",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 4,
-      targetSelector: ".btn-primary, .card, .tag",
-      title: "Design System & Universal Conventions",
-      description: "Users should not have to wonder whether different words, situations, or actions mean the same thing. Follow platform and industry conventions.",
-      auditSeverity: 0,
-      implementationEvidence: "Unified color token palette (Cyan/Indigo primary accents, Emerald success, Amber warning); identical card padding and elevation rules; standard Ctrl+K command shortcut.",
-      cognitiveBenefit: "Leverages Jacob's Law (users spend most of their time on other sites; standard patterns yield immediate familiarity)."
-    },
-    {
-      id: "H5",
-      heuristic: "Error Prevention",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 5,
-      targetSelector: ".palette-input, .sus-btn, .btn",
-      title: "Proactive Constraint & Input Safeguards",
-      description: "Better than good error messages is a careful design which prevents a problem from occurring in the first place.",
-      auditSeverity: 0,
-      implementationEvidence: "Strict input constraints in command palette; discrete, bounds-checked Likert options (1-5) in SUS survey preventing out-of-range scoring; safe fallback navigation.",
-      cognitiveBenefit: "Protects users from frustration, prevents wasted effort, and ensures valid submissions."
-    },
-    {
-      id: "H6",
-      heuristic: "Recognition Rather Than Recall",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 6,
-      targetSelector: ".command-palette, .filter-chip, .tooltip-trigger",
-      title: "Reduced Short-Term Working Memory Load",
-      description: "Minimize the user's memory load by making elements, actions, and options visible. The user should not have to remember information from one part of the interface to another.",
-      auditSeverity: 0,
-      implementationEvidence: "Sticky navigation menu; visual category filter tags with item counters; command palette listing searchable actions; contextual tooltips on abbreviations.",
-      cognitiveBenefit: "Preserves Miller's 7±2 cognitive capacity for evaluating content rather than navigating the interface."
-    },
-    {
-      id: "H7",
-      heuristic: "Flexibility and Efficiency of Use",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 7,
-      targetSelector: "#command-palette-trigger, .quick-keys, #btn-theme-toggle",
-      title: "Accelerators for Power & Novice Users",
-      description: "Shortcuts — hidden from novice users — may often speed up the interaction for the expert user such that the system can cater to both inexperienced and experienced users.",
-      auditSeverity: 0,
-      implementationEvidence: "Global 'Ctrl+K' command search palette; keyboard hotkeys ('?' for help, 'T' for theme toggle, 'H' for HCI lens); one-click copy buttons for email/phone.",
-      cognitiveBenefit: "Supports both slow linear scanning and rapid keyboard-driven power navigation."
-    },
-    {
-      id: "H8",
-      heuristic: "Aesthetic and Minimalist Design",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 8,
-      targetSelector: ".hero-section, .project-card, .glass-panel",
-      title: "High Signal-to-Noise Ratio & Whitespace",
-      description: "Dialogues should not contain information which is irrelevant or rarely needed. Every extra unit of information in a dialogue competes with the relevant units of information.",
-      auditSeverity: 0,
-      implementationEvidence: "Glassmorphic card architecture with 24px-32px breathing room; progressive disclosure (summaries displayed by default, deep technical equations in modals); crisp dark theme.",
-      cognitiveBenefit: "Maximizes visual hierarchy, directs focal attention to Tarun's core strengths, and prevents sensory overload."
-    },
-    {
-      id: "H9",
-      heuristic: "Help Users Recognize, Diagnose, and Recover from Errors",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 9,
-      targetSelector: ".form-error, .toast-container",
-      title: "Actionable, Plain-Language Error Guidance",
-      description: "Error messages should be expressed in plain language (no error codes), precisely indicate the problem, and constructively suggest a solution.",
-      auditSeverity: 0,
-      implementationEvidence: "Friendly inline warnings like 'Please enter a valid email address (e.g. name@domain.com)' instead of generic 'Invalid input'; red border with contextual guidance.",
-      cognitiveBenefit: "Eliminates confusion and guides the user toward immediate correction."
-    },
-    {
-      id: "H10",
-      heuristic: "Help and Documentation",
-      framework: "Nielsen's 10 Heuristics",
-      ruleNumber: 10,
-      targetSelector: "#btn-hci-modal, #btn-help-shortcuts",
-      title: "Contextual Guidance & HCI Evaluation Lab",
-      description: "Even though it is better if the system can be used without documentation, it may be necessary to provide help and documentation.",
-      auditSeverity: 0,
-      implementationEvidence: "Interactive HCI Usability Suite built right into the header; comprehensive keyboard shortcut cheatsheet modal; SUS evaluation survey with clear Likert instructions.",
-      cognitiveBenefit: "Empowers peer reviewers, professors, and visitors to verify usability metrics transparently."
-    },
-    {
-      id: "G1",
-      heuristic: "Law of Proximity",
-      framework: "Gestalt Psychology",
-      ruleNumber: 11,
-      targetSelector: ".project-card-meta, .education-card",
-      title: "Spatial Clustering of Related Attributes",
-      description: "Objects that are near each other tend to be grouped together cognitively.",
-      auditSeverity: 0,
-      implementationEvidence: "Project metrics, tech tags, and action buttons are grouped into separate distinct sub-containers with consistent 8px-12px gutters.",
-      cognitiveBenefit: "Users perceive related data points as a cohesive semantic unit without conscious effort."
-    },
-    {
-      id: "F1",
-      heuristic: "Fitts's Law",
-      framework: "Motor Ergonomics",
-      ruleNumber: 12,
-      targetSelector: ".btn-primary, .nav-link, .modal-close",
-      title: "Target Size & Movement Velocity",
-      description: "The time required to rapidly move to a target area is a function of the ratio between the distance to the target and the width of the target.",
-      auditSeverity: 0,
-      implementationEvidence: "All interactive buttons and navigation links maintain a minimum hit area of 44x44px for touch and cursor; sticky navigation pinned to screen edge reduces distance.",
-      cognitiveBenefit: "Dramatically reduces mouse travel time, miss-clicks, and physical interaction friction."
-    },
-    {
-      id: "HICK1",
-      heuristic: "Hick-Hyman Law",
-      framework: "Cognitive Psychology",
-      ruleNumber: 13,
-      targetSelector: ".filter-group, .nav-links",
-      title: "Decision Time Reduction Through Categorization",
-      description: "The time it takes to make a decision increases logarithmically with the number and complexity of choices.",
-      auditSeverity: 0,
-      implementationEvidence: "Projects and blogs are categorized into 3-4 distinct logical buckets; navigation has only 6 primary anchors; command palette categorizes commands.",
-      cognitiveBenefit: "Accelerates selection time and prevents analysis paralysis."
-    }
-  ],
-
-  // System Usability Scale (SUS) Standard Survey Questions (Brooke, 1996)
-  susQuestions: [
-    { id: 1, text: "I think that I would like to use this personal profile/portfolio frequently.", positive: true },
-    { id: 2, text: "I found the interface unnecessarily complex.", positive: false },
-    { id: 3, text: "I thought the interface was easy to use.", positive: true },
-    { id: 4, text: "I think that I would need the support of a technical person to be able to use this profile.", positive: false },
-    { id: 5, text: "I found the various functions (project simulators, blog reader, HCI inspector) were well integrated.", positive: true },
-    { id: 6, text: "I thought there was too much inconsistency in this interface.", positive: false },
-    { id: 7, text: "I would imagine that most people would learn to use this interface very quickly.", positive: true },
-    { id: 8, text: "I found the interface very cumbersome to use.", positive: false },
-    { id: 9, text: "I felt very confident using the interface.", positive: true },
-    { id: 10, text: "I needed to learn a lot of things before I could get going with this profile.", positive: false }
-  ],
-
-  // Guided Usability Benchmark Tasks for Evaluators
-  usabilityTasks: [
-    {
-      id: "task-1",
-      name: "Locate Academic Credentials & Research Internship",
-      objective: "Find Tarun's undergraduate CGPA at VJTI and the research institute where he conducted cyberattack modeling.",
-      targetAnchor: "#experience",
-      verificationKey: "iiit-una",
-      hint: "Scroll or navigate to the 'Academics & Experience' section.",
-      expectedDurationSec: 20
-    },
-    {
-      id: "task-2",
-      name: "Interact with Project Anomaly Simulator",
-      objective: "Navigate to the Projects section, select 'AI-Powered Network Traffic Classification System', and test the packet classification simulator.",
-      targetAnchor: "#projects",
-      verificationKey: "traffic-classifier",
-      hint: "Click 'Projects' in the header, locate the traffic classifier, and click 'Launch Live Simulator'.",
-      expectedDurationSec: 35
-    },
-    {
-      id: "task-3",
-      name: "Inspect an HCI Principle via the HCI Lens",
-      objective: "Toggle the 'HCI Lens' in the navigation bar to inspect Nielsen's Heuristics, then click any heuristic badge to view its design rationale.",
-      targetAnchor: "#hero",
-      verificationKey: "hci-lens-active",
-      hint: "Look for the 'HCI Lens' toggle switch in the top navigation bar.",
-      expectedDurationSec: 25
     }
   ]
 };

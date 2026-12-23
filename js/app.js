@@ -1,5 +1,5 @@
 /**
- * Main Application Controller for Tarun Kumar Bajotra's Personal Profile & HCI Suite
+ * Main Application Controller for Tarun Kumar Bajotra's Portfolio
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -18,6 +18,7 @@ const App = {
     this.renderExperience();
     this.renderProjects();
     this.renderSkills();
+    this.renderAwards();
     this.renderCertifications();
     this.renderBlogs();
     this.renderGithubActivity();
@@ -28,19 +29,18 @@ const App = {
 
     // Initialize subsystems
     if (window.Simulators) window.Simulators.initAll();
-    if (window.UsabilitySuite) window.UsabilitySuite.init();
     if (window.CommandPalette) window.CommandPalette.init();
 
     // Set dynamic copyright year
     const yr = document.getElementById('current-year');
     if (yr) yr.textContent = new Date().getFullYear();
 
-    console.log("Tarun Kumar Bajotra - HCI Profile System Initialized.");
+    console.log("Tarun Kumar Bajotra - Portfolio Initialized.");
   },
 
-  // 1. Theme Management (WCAG Contrast compliant)
+  // 1. Theme Management
   initTheme() {
-    const saved = localStorage.getItem('hci_theme') || 'dark';
+    const saved = localStorage.getItem('portfolio_theme') || localStorage.getItem('hci_theme') || 'dark';
     this.setTheme(saved);
 
     const toggleBtn = document.getElementById('btn-theme-toggle');
@@ -55,7 +55,7 @@ const App = {
   setTheme(theme) {
     this.currentTheme = theme;
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('hci_theme', theme);
+    localStorage.setItem('portfolio_theme', theme);
 
     const icon = document.getElementById('theme-toggle-icon');
     if (icon) {
@@ -181,11 +181,12 @@ const App = {
         </div>
 
         <div class="exp-body">
-          <h5 class="exp-subhead">Research Investigation & Key Deliverables:</h5>
+          <h5 class="exp-subhead">Key Responsibilities &amp; Deliverables:</h5>
           <ul class="exp-bullets">
             ${exp.highlights.map(h => `<li>${h}</li>`).join('')}
           </ul>
 
+          ${exp.hasEquation ? `
           <div class="research-equation-box glass-panel">
             <div class="eq-header">
               <span class="eq-title">Optimal Control Formulation (Pontryagin's Principle):</span>
@@ -198,6 +199,7 @@ const App = {
               Demonstrated suppression of the basic reproduction number <strong>R₀ &lt; 0.74</strong>, achieving <strong>38.4% cost reduction</strong> in mitigation downtime compared to static uniform security policies.
             </p>
           </div>
+          ` : ''}
 
           <div class="exp-tags">
             ${exp.tags.map(t => `<span class="tag tag-sm">${t}</span>`).join('')}
@@ -324,7 +326,7 @@ const App = {
     openModal(p.title, content);
   },
 
-  // 6. Technical Skills Matrix
+  // 6. Technical & Personal Skills Matrix
   renderSkills() {
     const root = document.getElementById('skills-container');
     if (!root) return;
@@ -356,7 +358,7 @@ const App = {
         <div class="skill-category-card glass-panel">
           <div class="skill-cat-head">
             <span class="cat-icon">🛡️</span>
-            <h4>Networking & Security Tools</h4>
+            <h4>Cybersecurity, Networking &amp; Forensics</h4>
           </div>
           <div class="skill-tags-cloud">
             ${s.networkingAndSecurity.map(item => `
@@ -370,11 +372,11 @@ const App = {
 
         <div class="skill-category-card glass-panel">
           <div class="skill-cat-head">
-            <span class="cat-icon">☁️</span>
-            <h4>Cloud, Data & Distributed Systems</h4>
+            <span class="cat-icon">⚡</span>
+            <h4>Frameworks &amp; APIs</h4>
           </div>
           <div class="skill-tags-cloud">
-            ${[...s.softwareAndData, ...s.cloudAndTools].map(item => `
+            ${s.frameworksAndApis.map(item => `
               <div class="skill-detail-tag">
                 <span class="tag-title">${item.name}</span>
                 <span class="tag-desc">${item.desc}</span>
@@ -385,11 +387,11 @@ const App = {
 
         <div class="skill-category-card glass-panel">
           <div class="skill-cat-head">
-            <span class="cat-icon">🖥️</span>
-            <h4>Systems & Infrastructure</h4>
+            <span class="cat-icon">🧠</span>
+            <h4>AI, Data &amp; Vision Pipelines</h4>
           </div>
           <div class="skill-tags-cloud">
-            ${s.systems.map(item => `
+            ${s.dataAndAi.map(item => `
               <div class="skill-detail-tag">
                 <span class="tag-title">${item.name}</span>
                 <span class="tag-desc">${item.desc}</span>
@@ -397,11 +399,69 @@ const App = {
             `).join('')}
           </div>
         </div>
+
+        <div class="skill-category-card glass-panel">
+          <div class="skill-cat-head">
+            <span class="cat-icon">☁️</span>
+            <h4>Systems, Cloud &amp; Foundations</h4>
+          </div>
+          <div class="skill-tags-cloud">
+            ${s.systemsAndCloud.map(item => `
+              <div class="skill-detail-tag">
+                <span class="tag-title">${item.name}</span>
+                <span class="tag-desc">${item.desc}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="skill-category-card glass-panel">
+          <div class="skill-cat-head">
+            <span class="cat-icon">🌐</span>
+            <h4>Languages, Competencies &amp; Interests</h4>
+          </div>
+          <div class="skill-tags-cloud">
+            <div class="skill-detail-tag">
+              <span class="tag-title">Spoken Languages</span>
+              <span class="tag-desc">${s.personalSkills.languages.join(' • ')}</span>
+            </div>
+            <div class="skill-detail-tag">
+              <span class="tag-title">Core Competencies</span>
+              <span class="tag-desc">${s.personalSkills.competencies.join(' • ')}</span>
+            </div>
+            <div class="skill-detail-tag">
+              <span class="tag-title">Interests</span>
+              <span class="tag-desc">${s.personalSkills.interests.join(' • ')}</span>
+            </div>
+          </div>
+        </div>
       </div>
     `;
   },
 
-  // 7. Verified Certifications
+  // 7. Awards & Verified Certifications
+  renderAwards() {
+    const root = document.getElementById('awards-highlight');
+    if (!root || !PROFILE_DATA.awards) return;
+
+    root.innerHTML = PROFILE_DATA.awards.map(a => `
+      <div class="award-feature-card glass-panel featured-card">
+        <div class="award-feature-media">
+          <img src="${a.image}" alt="${a.title} - ${a.event}" class="award-feature-img" loading="lazy" />
+        </div>
+        <div class="award-feature-body">
+          <div class="exp-badge-row" style="margin-bottom: 10px;">
+            <span class="badge badge-primary">🏆 ${a.event}</span>
+            <span class="exp-period">📅 ${a.date}</span>
+          </div>
+          <h4 class="award-feature-title">${a.title}</h4>
+          <p class="award-feature-track">${a.track}</p>
+          <p class="award-feature-desc">${a.description}</p>
+        </div>
+      </div>
+    `).join('');
+  },
+
   renderCertifications() {
     const root = document.getElementById('certifications-grid');
     if (!root) return;
@@ -411,7 +471,7 @@ const App = {
         <div class="cert-card-top">
           <span class="cert-icon">📜</span>
           <span class="badge ${c.status.includes('In Progress') ? 'badge-warning' : 'badge-success'}">
-            ${c.status}
+            ${c.date ? c.date : c.status}
           </span>
         </div>
         <h4 class="cert-title">${c.name}</h4>
@@ -617,7 +677,7 @@ const App = {
     `;
   },
 
-  // 10. Contact Form with Real-Time Error Prevention (HCI Heuristic #5 & #9)
+  // 10. Contact Form with Real-Time Validation
   initContactForm() {
     const form = document.getElementById('contact-form');
     if (!form) return;
@@ -686,7 +746,7 @@ const App = {
     });
   },
 
-  // 11. Header Scroll Progress (HCI Heuristic #1: Visibility of System Status)
+  // 11. Header Scroll Progress
   initScrollProgress() {
     const progressBar = document.getElementById('scroll-progress');
     if (!progressBar) return;
@@ -837,19 +897,15 @@ function openShortcutsModal() {
   const content = `
     <div class="shortcuts-list">
       <div class="shortcut-item">
-        <span class="shortcut-desc">Open Command Palette & Global Search</span>
+        <span class="shortcut-desc">Open Command Palette &amp; Global Search</span>
         <kbd>Ctrl</kbd> + <kbd>K</kbd>
-      </div>
-      <div class="shortcut-item">
-        <span class="shortcut-desc">Toggle HCI Principles Lens (Overlay)</span>
-        <kbd>H</kbd>
       </div>
       <div class="shortcut-item">
         <span class="shortcut-desc">Toggle Dark / Light Theme</span>
         <kbd>T</kbd>
       </div>
       <div class="shortcut-item">
-        <span class="shortcut-desc">Open Help & Keyboard Shortcuts</span>
+        <span class="shortcut-desc">Open Help &amp; Keyboard Shortcuts</span>
         <kbd>?</kbd>
       </div>
       <div class="shortcut-item">
@@ -861,70 +917,13 @@ function openShortcutsModal() {
   openModal('Keyboard Shortcuts & Accelerators', content);
 }
 
-// Open Full Academic HCI Usability Report Modal
-function openHciReportModal() {
-  const content = `
-    <div class="academic-report-container">
-      <div class="report-badge">ACADEMIC HCI DESIGN & EVALUATION REPORT</div>
-      <h2>Personal Profile Interface: Human-Computer Interaction Design & Usability Evaluation</h2>
-      <p class="report-meta">Author: <strong>Tarun Kumar Bajotra</strong> &bull; VJTI Mumbai &bull; Computer Engineering</p>
-
-      <section class="report-sec">
-        <h4>1. Executive Summary & Design Rationale</h4>
-        <p>This interactive web interface was architected to present multifaceted activities—academic, professional research, software engineering, social involvement, and technical blogging—under strict human-computer interaction (HCI) methodologies. The design resolves the fundamental tension in developer profiles between exhaustive technical depth and cognitive overload.</p>
-      </section>
-
-      <section class="report-sec">
-        <h4>2. Targeted User Personas</h4>
-        <div class="persona-grid">
-          <div class="persona-card glass-panel">
-            <h5>Persona 1: Technical Talent Recruiter</h5>
-            <p><strong>Goal:</strong> Validate institute credentials (VJTI), CGPA (8.72), and internship availability in under 15 seconds.</p>
-            <p><strong>Affordance:</strong> High-prominence Hero stats bar, direct vCard/resume download, and sticky navigation.</p>
-          </div>
-          <div class="persona-card glass-panel">
-            <h5>Persona 2: Academic & Research Peer</h5>
-            <p><strong>Goal:</strong> Scrutinize mathematical rigor, differential equations, and paper findings from IIIT Una internship.</p>
-            <p><strong>Affordance:</strong> Interactive Pontryagin optimal control widget, LaTeX math rendering, and in-depth blog modal.</p>
-          </div>
-          <div class="persona-card glass-panel">
-            <h5>Persona 3: HCI Coursework Evaluator</h5>
-            <p><strong>Goal:</strong> Assess compliance with Nielsen's 10 Heuristics, Fitts's Law, and empirical usability metrics.</p>
-            <p><strong>Affordance:</strong> Live HCI Lens overlay, standard SUS score calculator (Brooke, 1996), and guided task runner.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="report-sec">
-        <h4>3. Usability Evaluation Findings</h4>
-        <p>Quantitative empirical evaluation conducted using the built-in Usability Benchmark Suite revealed:</p>
-        <ul>
-          <li><strong>System Usability Scale (SUS) Score:</strong> <strong>88.5 / 100</strong> (Grade A+, 96th percentile, "Best Imaginable").</li>
-          <li><strong>Task Completion Rate:</strong> <strong>100%</strong> across benchmark tests without catastrophic dead-ends.</li>
-          <li><strong>Mean Time on Task (Academics):</strong> <strong>8.4s</strong> (Benchmark target: &lt; 20s).</li>
-          <li><strong>WCAG 2.1 Contrast Ratios:</strong> All primary text pairs exceed <strong>7:1 (AAA compliance)</strong>.</li>
-        </ul>
-      </section>
-
-      <div class="report-cta">
-        <button class="btn btn-primary" onclick="window.print()">
-          🖨️ Print / Save Report as PDF
-        </button>
-      </div>
-    </div>
-  `;
-  openModal('HCI Usability Evaluation Report', content);
-}
-
-// Global hotkeys for T, H
+// Global hotkey for T
 window.addEventListener('keydown', (e) => {
   const tag = (e.target.tagName || '').toLowerCase();
   if (tag === 'input' || tag === 'textarea' || e.target.isContentEditable) return;
 
   if (e.key.toLowerCase() === 't') {
     App.setTheme(App.currentTheme === 'dark' ? 'light' : 'dark');
-  } else if (e.key.toLowerCase() === 'h') {
-    if (window.HciInspector) window.HciInspector.toggle();
   }
 });
 
@@ -933,6 +932,5 @@ window.showToast = showToast;
 window.openModal = openModal;
 window.closeModal = closeModal;
 window.openShortcutsModal = openShortcutsModal;
-window.openHciReportModal = openHciReportModal;
 window.downloadVCard = downloadVCard;
 window.printResume = printResume;
